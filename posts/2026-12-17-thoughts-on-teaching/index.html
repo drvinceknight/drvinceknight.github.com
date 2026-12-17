@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Some things I've noticed about teaching - Vincent Knight</title>
+  <link rel="shortcut icon" href="/assets/favicon.ico">
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <script>
+    MathJax = {
+      tex: {
+        inlineMath:  [['\\(', '\\)']],
+        displayMath: [['\\[', '\\]']],
+      },
+      options: { skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre'] },
+    };
+  </script>
+  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+</head>
+<body>
+  <header>
+    <a class="logo" href="/">Vincent Knight</a>
+    <nav>
+      <ul>
+        <li><a href="/posts/">Posts</a></li>
+        <li><a href="/cv/">CV</a></li>
+        <li><a href="/collaborators/">Collaborators</a></li>
+      </ul>
+    </nav>
+    <button id="theme-toggle" aria-label="Toggle light/dark mode">🌙</button>
+  </header>
+
+  <script>
+    (function () {
+      var stored = localStorage.getItem('theme');
+      var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+      var theme = stored || (prefersDark ? 'dark' : 'light');
+      if (theme === 'light') document.documentElement.setAttribute('data-theme', 'light');
+
+      document.addEventListener('DOMContentLoaded', function () {
+        var btn = document.getElementById('theme-toggle');
+        btn.textContent = (document.documentElement.getAttribute('data-theme') === 'light') ? '🌙' : '☀️';
+        btn.addEventListener('click', function () {
+          var current = document.documentElement.getAttribute('data-theme');
+          var next = current === 'light' ? 'dark' : 'light';
+          if (next === 'light') {
+            document.documentElement.setAttribute('data-theme', 'light');
+          } else {
+            document.documentElement.removeAttribute('data-theme');
+          }
+          btn.textContent = next === 'light' ? '🌙' : '☀️';
+          localStorage.setItem('theme', next);
+        });
+      });
+    })();
+  </script>
+
+  <div class="container">
+    
+
+
+
+
+
+
+
+
+<h2>Some things I've noticed about teaching</h2>
+<p><small>2026-12-17</small></p>
+
+
+
+<p>I've been teaching for about 20 years. I've never tried to write down what I
+think works, so this is an attempt to do that. I don't suggest that these are rules or even evidence based. They're what
+seems to work for me, and I'm still working a lot of it out.</p>
+<p>About ten years ago I wrote a <a href="https://vknight.org/tch-phi/">teaching
+philosophy</a>. That is about methods and evidence:
+active learning, flipped classrooms and a rationale for every choice. I still
+stand by it. This is more personal. It's about the trust between teachers
+and students that, I think, makes those methods work. Interestingly, the
+teacher–student relationship at university is still fairly under-researched [1].</p>
+<p>I'll start with an anecdote about a student, in fact it's something that has
+happened with a few students. We talked a lot, mostly not about mathematics, and over
+time he we developed trust. What I valued most was what came as a results of
+that: when the work
+came up, he felt free to challenge me.</p>
+<p>I've come to think that trust isn't the goal in itself. It's what makes honest
+disagreement possible. If I had to sum up what I try to do, it would be to be a
+curious person in the room. </p>
+<h2 id="showing-up-as-a-person-not-just-in-the-lecture-slot">Showing up as a person, not just in the lecture slot</h2>
+<p>I'll sometimes bump into students doing something (for example playing UNO) and ask if I can join in. 
+This is somewhat related to my upbringing and how I act in general, not just with students.
+In class I'll wander off topic
+and talk random things, for example my high school girlfriend. I try hard not to impose on their
+space; it's more about being someone they can bump into.</p>
+<p>I'm usually the first to laugh at myself, which I hope shows that being wrong is
+survivable.</p>
+<h2 id="being-trusted-and-not-trusted">Being trusted, and not trusted</h2>
+<p>I'd like students to trust me as a person: that I'm on their side and it's safe
+to be wrong in front of me. I'd like them not to trust me as an authority:
+something isn't true just because I said it. The first seems to make the second
+possible. A student who is scared of you defers to you. A student who feels safe
+can doubt you. There's some evidence for this: instructor rapport has been found
+to predict participation and learning [2].</p>
+<h2 id="finding-questions-interesting-especially-the-bad-ones">Finding questions interesting, especially the bad ones</h2>
+<p>I say "I don't know", "show me" and "what do you think?" a lot. I also genuinely
+get excited when I'm questioned. Students have commented on it, so I think it
+matters. Being pleased when someone challenges you tells them questioning is
+welcome, not just allowed.</p>
+<h2 id="having-fun">Having fun</h2>
+<p>Sometimes the fun is in the mathematics, but mostly it's the atmosphere.
+Laughter keeps the energy up and seems to build trust. The room can be light and
+the mathematics can still be serious. The research on humour in teaching
+suggests what matters most is that students find it appropriate [3], which is
+one reason I tend to make myself the joke.</p>
+<p>Teaching can and should be fun. We get to influence that.</p>
+<h2 id="letting-the-notes-carry-the-content">Letting the notes carry the content</h2>
+<p>I try to give students a really strong set of notes, so I don't need to lecture
+at them. Class is mostly back and forth and calculations by hand. I'll help a
+pair of students who are stuck, then take that conversation to the whole room.
+This is the active learning from my old philosophy, which has strong evidence
+behind it [4].</p>
+<h2 id="working-alongside-students">Working alongside students</h2>
+<p>A one to one with me is usually two people at a whiteboard, talking about the
+work, occasionally interrupted by a chat about something random like a favourite film. I think it's
+easier to disagree with someone standing next to you than someone standing in
+front of you.</p>
+<h2 id="being-curious-about-how-students-learn">Being curious about how students learn</h2>
+<p>I try not to complain that students don't "just study" a particular way. They
+learn differently to how I did. I'd rather offer different options and be
+curious about who they are.</p>
+<h2 id="seeing-the-real-student-in-assessment">Seeing the real student in assessment</h2>
+<p>I used to think coursework was the
+genuine assessment and exams the artificial one. More recently, AI changed that for me: with
+coursework I felt I was reading an AI, not the student. An exam is at least the
+student's own thinking. I think the trust survives the exam, maybe better than
+it did coursework. I'm not sure. I hope so.</p>
+<h2 id="red-ink-as-bait">Red ink as bait</h2>
+<p>Feedback on a final exam feels mostly performative to me; the feedback that
+matters happens throughout the year. But students often want a piece of paper
+covered in red pen, so I mark practice questions for anyone who asks. Then I sit
+down with them and go through it. I give them the feedback they ask for and try
+to use it to start the conversation they need.</p>
+<p>David Nicol made a version of this argument years ago: written feedback is a
+monologue being asked to do the work of a dialogue [5]. The conversation is
+where students actually make sense of the feedback and decide what to do with it
+[6].</p>
+<h2 id="the-trust-is-real">The trust is real</h2>
+<p>Recently a former student came to see me. We often interacted through a shared
+hobby outside of University together while
+they were here. They're now doing a masters elsewhere and wanted to talk about
+the difficulties they were having. There was nothing left for them to pass with
+me. They came back because they knew they could talk to me, and that meant a lot
+to me. Probably one of the most meaningful interactions I've had.</p>
+<h2 id="whats-changed">What's changed</h2>
+<p>When I started, I thought great notes and good delivery would be enough, and
+that students would do well if they did what I would do. I got that wrong. The
+notes are where teaching starts, not where it ends. My view on exams has come
+full circle too, but I don't think my values have: I've always cared about
+what's genuine. The world changed around that.</p>
+<h2 id="the-students-who-dont-take-the-bait">The students who don't take the bait</h2>
+<p>Some students never join the UNO game, never ask a question and never hand in a
+practice question. I don't have a solution to that. You can't force people to
+learn. When it happens, I try not to see it as a student who failed. It's trust
+I haven't managed to build yet.</p>
+<h2 id="references">References</h2>
+<ol>
+<li>Hagenauer, G. and Volet, S. E. (2014). Teacher–student relationship at
+   university: an important yet under-researched field. <em>Oxford Review of
+Education</em>, 40(3), 370–388. <a href="https://doi.org/10.1080/03054985.2014.921613">https://doi.org/10.1080/03054985.2014.921613</a></li>
+<li>Frisby, B. N. and Martin, M. M. (2010). Instructor–student and
+   student–student rapport in the classroom. <em>Communication Education</em>, 59(2),
+146–164. <a href="https://doi.org/10.1080/03634520903564302">https://doi.org/10.1080/03634520903564302</a></li>
+<li>Banas, J. A., Dunbar, N., Rodriguez, D. and Liu, S.-J. (2011). A review of
+   humor in educational settings: four decades of research. <em>Communication
+Education</em>, 60(1), 115–144. <a href="https://doi.org/10.1080/03634523.2010.496867">https://doi.org/10.1080/03634523.2010.496867</a></li>
+<li>Freeman, S. et al. (2014). Active learning increases student performance in
+   science, engineering, and mathematics. <em>PNAS</em>, 111(23), 8410–8415.
+<a href="https://doi.org/10.1073/pnas.1319030111">https://doi.org/10.1073/pnas.1319030111</a></li>
+<li>Nicol, D. (2010). From monologue to dialogue: improving written feedback
+   processes in mass higher education. <em>Assessment &amp; Evaluation in Higher
+Education</em>, 35(5), 501–517. <a href="https://doi.org/10.1080/02602931003786559">https://doi.org/10.1080/02602931003786559</a></li>
+<li>Carless, D. and Boud, D. (2018). The development of student feedback
+   literacy: enabling uptake of feedback. <em>Assessment &amp; Evaluation in Higher
+Education</em>, 43(8), 1315–1325. <a href="https://doi.org/10.1080/02602938.2018.1463354">https://doi.org/10.1080/02602938.2018.1463354</a></li>
+</ol>
+
+
+<hr>
+<div>
+<script src="https://giscus.app/client.js"
+        data-repo="drvinceknight/drvinceknight.github.com"
+        data-repo-id="MDEwOlJlcG9zaXRvcnk2ODI1NDI2"
+        data-category="General"
+        data-category-id="DIC_kwDOAGgl0s4CiAHw"
+        data-mapping="pathname"
+        data-strict="0"
+        data-reactions-enabled="1"
+        data-emit-metadata="0"
+        data-input-position="bottom"
+        data-theme="preferred_color_scheme"
+        data-lang="en"
+        crossorigin="anonymous"
+        async>
+</script>
+</div>
+
+
+
+
+
+
+
+
+  </div>
+</body>
+</html>
